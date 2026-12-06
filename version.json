@@ -1,0 +1,8 @@
+{
+    "version": "1.0.0",
+    "critical": false,
+    "changelog": [
+        "First release of TrueAim: evidence-based PvP anti-cheat with investigation cases, staff menu, MySQL bans and Discord logs."
+    ],
+    "download": "https://komadev.dk"
+}
